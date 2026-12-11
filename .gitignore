@@ -1,0 +1,19 @@
+# PHP / Composer
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# AI / agent
+.ai-dev/
+
+# Keys and secrets
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db

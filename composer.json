@@ -1,0 +1,20 @@
+{
+  "name": "nerdcard/nerdcard",
+  "description": "Digital business card application with secure authentication and MFA",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Ryan Huff"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "NerdCard\\": "src/"
+    }
+  },
+  "require": {},
+  "config": {
+    "optimize-autoloader": true
+  }
+}
